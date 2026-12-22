@@ -4,16 +4,37 @@ NOTE: can search keyboard shortcuts in Settings tab
 
 space -- toggle play
 fn + <left_arrow> -- back to beginning
+fn + <right_arrow> -- back to ending
 l -- toggle looping -- based on beginning and ending market of loops
 gain -- to make a track louder or quieter -- in Action Panel to left
 volume -- adjust in left_panel or in right sub panel of track_viewport
 r -- record
+w -- jump back to selected clips or start
+  double click to go to start if you have selected clips
+{ } -- jump to begin and end marker
+
+timeline: -- usually works in empty spaces and sometimes on tracks/clips
+  drag to pane
+  option+drag/click to move cursor
+  right_click-drag to zoom in and out
+
+resize tracks:
+  handle pops up when you hover over bottom of a track
+    click and drag -- resize single track
+    shift - click and drag -- resize all track
 
 (bottom right of track_viewport)
 n -- zoom to fit screen
+shift-n -- zoom to selection to fit screen
 f5 -- zoom horizontal
 f6 -- zoom vertical
 up_arrow and down_arrow also zoom
+  hold shift for 5x
+  hold cmd to only zoom vertically
+cmd-option-drag -- box select an area to fit your screen to
+  cmd-option-click to unzoom by the steps your zoom in
+
+option-m -- render clip / merge multiple clips / flatten FXs on clip so that its just a clip with the FXs applied dirty
 
 d -- duplicate clip
 b -- toggles right panel
@@ -38,6 +59,10 @@ complete piece level (dbs) at bottom right
 loop tool -- header of clip -- makes hollow arrow for trim clip actually repeat the track instead as you drag it out
 
 name track -- left_panel
+
+adjust wave scale of an audio clip
+  click wave next to Z at bottom_right of tracks panel
+    right_click it to change the zoom scale
 
 ## Plugin / Effects (instruments as well)
 
@@ -104,6 +129,17 @@ Export can be found in right_panel: Files -> Project Files(in square_with_cut_ic
 # right_panel: Files -> Project Files(in square with cut icon)
 
 can bookmark folder (favorite): nav to folder, click square_with_cut_icon, click 'Bookmark current folder'
+
+# audio clips
+
+## effects -- FX in middle of clip top_bar
+
+### volume/gain curves - easy way to bump or lower volume in areas that need it -- Add clip efect -> Volume -> Volume
+double click (or option-click) to add breakpoints to break the curve up to isolate areas that need diff curves
+NOTE: can create a step by:
+  1. create breakpoints
+  2. hold cmd, select both breakpoint and drag up or down
+  3. to adjust after releaseing, dont hold cmd anymore
 
 # Midi
 
@@ -206,3 +242,4 @@ chop clip into 2
 
 merge multiple clips
   select all clips
+    option+m
