@@ -186,6 +186,24 @@ can be used to draw in a step series of notes
 ## color groups
 notes can be color coated so that the job of notes is easier to understand -- just select the notes you want to recolor and set the color
 
+## Timestretching
+
+### full clip stretching
+hold down option/alt and drag on hollow arrow on a clip
+NOTE: Stretch mode matters alot (not applicable to Midi clips)
+  Elastic (Pro) is likely what you want
+  found on left_panel actions
+
+### partial clip stretching
+
+#### effects -- FX in middle of clip top_bar
+add effect -> Time/Pitch -> Warp Time
+add points by clicking the black_pipe (layer) up top the clip
+drag a point to cause stretching between 2 points
+right click a point to be able to remove all markers
+NOTE: point=marker
+NOTE: right click the layer in order to remove the layer -- could have multiple layers of FX
+
 ## Sounds - instrument plugins
 
 ### Attracktive -- main waveform / tracktion plugin that has tons of sounds
